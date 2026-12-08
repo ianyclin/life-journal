@@ -6,7 +6,7 @@
 沒有帳號、沒有伺服器、沒有追蹤，離線也能用。
 
 **線上使用：** <https://ianyclin.github.io/life-journal/>
-**製作：** [fb / 指數三寶飯](https://www.facebook.com/profile.php?id=100084000897269)
+**製作：** [Threads / 三寶飯](https://www.threads.com/@sanbaofang)
 
 ---
 
